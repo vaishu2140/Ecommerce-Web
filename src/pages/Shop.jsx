@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useParams } from "react-router-dom";
 import ProductList from "../components/ProductList";
-import products from "../data/products";
+// import products from "../data/products";
 
 const ALL_CATEGORIES = "all";
 
